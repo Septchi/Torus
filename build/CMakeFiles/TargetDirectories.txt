@@ -1,0 +1,3 @@
+/home/septchi/Projects/Torus/build/CMakeFiles/Torus.dir
+/home/septchi/Projects/Torus/build/CMakeFiles/edit_cache.dir
+/home/septchi/Projects/Torus/build/CMakeFiles/rebuild_cache.dir
