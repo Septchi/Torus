@@ -8,7 +8,7 @@ Mesh::Mesh(const std::vector<Vertex> &vertices,
     : m_indexCount(static_cast<unsigned int>(indices.size())) {
     glGenVertexArrays(1, &m_vao);
     glGenBuffers(1, &m_vbo);
-    glGenBuffers(1, &m_ebo); // <-- EBO created here
+    glGenBuffers(1, &m_ebo);
 
     glBindVertexArray(m_vao);
 

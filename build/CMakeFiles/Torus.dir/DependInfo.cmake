@@ -12,6 +12,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/septchi/Projects/Torus/src/core/Application.cpp" "CMakeFiles/Torus.dir/src/core/Application.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/core/Application.cpp.o.d"
   "/home/septchi/Projects/Torus/src/core/Window.cpp" "CMakeFiles/Torus.dir/src/core/Window.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/core/Window.cpp.o.d"
   "/home/septchi/Projects/Torus/src/main.cpp" "CMakeFiles/Torus.dir/src/main.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/main.cpp.o.d"
+  "/home/septchi/Projects/Torus/src/render/Mesh.cpp" "CMakeFiles/Torus.dir/src/render/Mesh.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/render/Mesh.cpp.o.d"
   "/home/septchi/Projects/Torus/src/render/Shader.cpp" "CMakeFiles/Torus.dir/src/render/Shader.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/render/Shader.cpp.o.d"
   "/home/septchi/Projects/Torus/src/util/FileIO.cpp" "CMakeFiles/Torus.dir/src/util/FileIO.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/util/FileIO.cpp.o.d"
   "/home/septchi/Projects/Torus/src/util/Log.cpp" "CMakeFiles/Torus.dir/src/util/Log.cpp.o" "gcc" "CMakeFiles/Torus.dir/src/util/Log.cpp.o.d"

@@ -6,6 +6,7 @@ Torus: \
   CMakeFiles/Torus.dir/src/core/Application.cpp.o \
   CMakeFiles/Torus.dir/src/core/Window.cpp.o \
   CMakeFiles/Torus.dir/src/main.cpp.o \
+  CMakeFiles/Torus.dir/src/render/Mesh.cpp.o \
   CMakeFiles/Torus.dir/src/render/Shader.cpp.o \
   CMakeFiles/Torus.dir/src/util/FileIO.cpp.o \
   CMakeFiles/Torus.dir/src/util/Log.cpp.o \
@@ -63,6 +64,8 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o:
 CMakeFiles/Torus.dir/src/core/Window.cpp.o:
 
 CMakeFiles/Torus.dir/src/main.cpp.o:
+
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.o:
 
 CMakeFiles/Torus.dir/src/render/Shader.cpp.o:
 

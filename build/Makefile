@@ -226,6 +226,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/render/Mesh.o: src/render/Mesh.cpp.o
+.PHONY : src/render/Mesh.o
+
+# target to build an object file
+src/render/Mesh.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Mesh.cpp.o
+.PHONY : src/render/Mesh.cpp.o
+
+src/render/Mesh.i: src/render/Mesh.cpp.i
+.PHONY : src/render/Mesh.i
+
+# target to preprocess a source file
+src/render/Mesh.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Mesh.cpp.i
+.PHONY : src/render/Mesh.cpp.i
+
+src/render/Mesh.s: src/render/Mesh.cpp.s
+.PHONY : src/render/Mesh.s
+
+# target to generate assembly for a file
+src/render/Mesh.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Mesh.cpp.s
+.PHONY : src/render/Mesh.cpp.s
+
 src/render/Shader.o: src/render/Shader.cpp.o
 .PHONY : src/render/Shader.o
 
@@ -319,6 +343,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/render/Mesh.o"
+	@echo "... src/render/Mesh.i"
+	@echo "... src/render/Mesh.s"
 	@echo "... src/render/Shader.o"
 	@echo "... src/render/Shader.i"
 	@echo "... src/render/Shader.s"

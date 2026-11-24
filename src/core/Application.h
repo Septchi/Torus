@@ -1,9 +1,12 @@
 #pragma once
 
 #include "core/Window.h"
+#include "render/Mesh.h"
 #include "render/Shader.h"
-#include <memory>
+
+#include <SDL3/SDL_events.h>
 #include <glm/glm.hpp>
+#include <memory>
 
 namespace Core {
 
@@ -22,13 +25,23 @@ class Application {
     int Run();
 
   private:
+    bool InitGeometry();
+    bool InitShaders();
+    void HandleEvent(const SDL_Event &e);
+
+    void Update(float dt);
+    void Render();
+
     std::unique_ptr<Window> m_window;
+    std::unique_ptr<Render::Mesh> m_cube;
+    Render::Shader m_shader;
+
+    int m_mvpLocation = -1;
+    int m_windowWidth = 1080;
+    int m_windowHeight = 720;
     bool m_running = false;
-    Render::Shader m_triangleShader;
-    GLuint m_vao = 0;
-    GLuint m_vbo = 0;
-    GLuint m_ebo = 0;
-    glm::mat4 m_mvpMatrix;
+
+    Uint64 m_lastTicks;
 };
 
 } // namespace Core

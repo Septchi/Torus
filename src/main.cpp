@@ -1,10 +1,8 @@
-// src/main.cpp
 #include "core/Application.h"
 
-int main() {
-  Core::Application app;
-  if (!app.Init()) {
-    return 1;
-  }
-  return app.Run();
+int main(int, char **) {
+    Core::Application app;
+    if (!app.Init())
+        return 1;
+    return app.Run();
 }

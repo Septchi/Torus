@@ -8,6 +8,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Torus.dir/src/core/Window.cpp.o.d"
   "CMakeFiles/Torus.dir/src/main.cpp.o"
   "CMakeFiles/Torus.dir/src/main.cpp.o.d"
+  "CMakeFiles/Torus.dir/src/render/Mesh.cpp.o"
+  "CMakeFiles/Torus.dir/src/render/Mesh.cpp.o.d"
   "CMakeFiles/Torus.dir/src/render/Shader.cpp.o"
   "CMakeFiles/Torus.dir/src/render/Shader.cpp.o.d"
   "CMakeFiles/Torus.dir/src/util/FileIO.cpp.o"

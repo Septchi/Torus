@@ -128,10 +128,24 @@ CMakeFiles/Torus.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Torus.dir/src/main.cpp.s"
 	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/septchi/Projects/Torus/src/main.cpp -o CMakeFiles/Torus.dir/src/main.cpp.s
 
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.o: CMakeFiles/Torus.dir/flags.make
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.o: /home/septchi/Projects/Torus/src/render/Mesh.cpp
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.o: CMakeFiles/Torus.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Torus.dir/src/render/Mesh.cpp.o"
+	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Torus.dir/src/render/Mesh.cpp.o -MF CMakeFiles/Torus.dir/src/render/Mesh.cpp.o.d -o CMakeFiles/Torus.dir/src/render/Mesh.cpp.o -c /home/septchi/Projects/Torus/src/render/Mesh.cpp
+
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Torus.dir/src/render/Mesh.cpp.i"
+	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/septchi/Projects/Torus/src/render/Mesh.cpp > CMakeFiles/Torus.dir/src/render/Mesh.cpp.i
+
+CMakeFiles/Torus.dir/src/render/Mesh.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Torus.dir/src/render/Mesh.cpp.s"
+	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/septchi/Projects/Torus/src/render/Mesh.cpp -o CMakeFiles/Torus.dir/src/render/Mesh.cpp.s
+
 CMakeFiles/Torus.dir/src/render/Shader.cpp.o: CMakeFiles/Torus.dir/flags.make
 CMakeFiles/Torus.dir/src/render/Shader.cpp.o: /home/septchi/Projects/Torus/src/render/Shader.cpp
 CMakeFiles/Torus.dir/src/render/Shader.cpp.o: CMakeFiles/Torus.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Torus.dir/src/render/Shader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Torus.dir/src/render/Shader.cpp.o"
 	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Torus.dir/src/render/Shader.cpp.o -MF CMakeFiles/Torus.dir/src/render/Shader.cpp.o.d -o CMakeFiles/Torus.dir/src/render/Shader.cpp.o -c /home/septchi/Projects/Torus/src/render/Shader.cpp
 
 CMakeFiles/Torus.dir/src/render/Shader.cpp.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/Torus.dir/src/render/Shader.cpp.s: cmake_force
 CMakeFiles/Torus.dir/src/util/FileIO.cpp.o: CMakeFiles/Torus.dir/flags.make
 CMakeFiles/Torus.dir/src/util/FileIO.cpp.o: /home/septchi/Projects/Torus/src/util/FileIO.cpp
 CMakeFiles/Torus.dir/src/util/FileIO.cpp.o: CMakeFiles/Torus.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Torus.dir/src/util/FileIO.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Torus.dir/src/util/FileIO.cpp.o"
 	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Torus.dir/src/util/FileIO.cpp.o -MF CMakeFiles/Torus.dir/src/util/FileIO.cpp.o.d -o CMakeFiles/Torus.dir/src/util/FileIO.cpp.o -c /home/septchi/Projects/Torus/src/util/FileIO.cpp
 
 CMakeFiles/Torus.dir/src/util/FileIO.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/Torus.dir/src/util/FileIO.cpp.s: cmake_force
 CMakeFiles/Torus.dir/src/util/Log.cpp.o: CMakeFiles/Torus.dir/flags.make
 CMakeFiles/Torus.dir/src/util/Log.cpp.o: /home/septchi/Projects/Torus/src/util/Log.cpp
 CMakeFiles/Torus.dir/src/util/Log.cpp.o: CMakeFiles/Torus.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Torus.dir/src/util/Log.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Torus.dir/src/util/Log.cpp.o"
 	/usr/sbin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Torus.dir/src/util/Log.cpp.o -MF CMakeFiles/Torus.dir/src/util/Log.cpp.o.d -o CMakeFiles/Torus.dir/src/util/Log.cpp.o -c /home/septchi/Projects/Torus/src/util/Log.cpp
 
 CMakeFiles/Torus.dir/src/util/Log.cpp.i: cmake_force
@@ -176,6 +190,7 @@ Torus_OBJECTS = \
 "CMakeFiles/Torus.dir/src/core/Application.cpp.o" \
 "CMakeFiles/Torus.dir/src/core/Window.cpp.o" \
 "CMakeFiles/Torus.dir/src/main.cpp.o" \
+"CMakeFiles/Torus.dir/src/render/Mesh.cpp.o" \
 "CMakeFiles/Torus.dir/src/render/Shader.cpp.o" \
 "CMakeFiles/Torus.dir/src/util/FileIO.cpp.o" \
 "CMakeFiles/Torus.dir/src/util/Log.cpp.o"
@@ -187,6 +202,7 @@ Torus: CMakeFiles/Torus.dir/external/glad/src/glad.c.o
 Torus: CMakeFiles/Torus.dir/src/core/Application.cpp.o
 Torus: CMakeFiles/Torus.dir/src/core/Window.cpp.o
 Torus: CMakeFiles/Torus.dir/src/main.cpp.o
+Torus: CMakeFiles/Torus.dir/src/render/Mesh.cpp.o
 Torus: CMakeFiles/Torus.dir/src/render/Shader.cpp.o
 Torus: CMakeFiles/Torus.dir/src/util/FileIO.cpp.o
 Torus: CMakeFiles/Torus.dir/src/util/Log.cpp.o
@@ -197,7 +213,7 @@ Torus: /usr/lib/libglm.a
 Torus: /usr/lib/libGLX.so
 Torus: /usr/lib/libOpenGL.so
 Torus: CMakeFiles/Torus.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable Torus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/septchi/Projects/Torus/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable Torus"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Torus.dir/link.txt --verbose=$(VERBOSE)
 	/usr/sbin/cmake -E copy_directory /home/septchi/Projects/Torus/assets /home/septchi/Projects/Torus/build/assets
 

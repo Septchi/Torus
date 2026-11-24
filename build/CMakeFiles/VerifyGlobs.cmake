@@ -33,6 +33,7 @@ set(OLD_GLOB
   "/home/septchi/Projects/Torus/src/core/Application.cpp"
   "/home/septchi/Projects/Torus/src/core/Window.cpp"
   "/home/septchi/Projects/Torus/src/main.cpp"
+  "/home/septchi/Projects/Torus/src/render/Mesh.cpp"
   "/home/septchi/Projects/Torus/src/render/Shader.cpp"
   "/home/septchi/Projects/Torus/src/util/FileIO.cpp"
   "/home/septchi/Projects/Torus/src/util/Log.cpp"

@@ -1,6 +1,5 @@
 #pragma once
 
-#include <glad/glad.h>
 #include <string>
 
 namespace Render {
@@ -13,24 +12,21 @@ class Shader {
     Shader(const Shader &) = delete;
     Shader &operator=(const Shader &) = delete;
 
-    Shader(Shader &&other) noexcept;
-    Shader &operator=(Shader &&other) noexcept;
-
-    // Compiles and links a vertex/fragment pair.
-    // Returns false on any failure; errors are logged via Log::Error.
     bool LoadFromFiles(const std::string &vertPath,
                        const std::string &fragPath);
+    bool LoadFromSource(const std::string &vertSrc, const std::string &fragSrc);
 
     void Bind() const;
-
-    GLuint Program() const { return m_program; }
+    int UniformLocation(const char *name) const;
+    unsigned int Program() const { return m_program; }
     bool IsValid() const { return m_program != 0; }
 
   private:
-    GLuint m_program = 0;
+    static unsigned int CompileStage(unsigned int type,
+                                     const std::string &source,
+                                     const char *stageName);
 
-    static GLuint CompileStage(GLenum type, const std::string &source,
-                               const std::string &debugName);
+    unsigned int m_program = 0;
 };
 
 } // namespace Render
