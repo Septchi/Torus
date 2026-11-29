@@ -4,6 +4,7 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /home/septchi/Projects/Torus/src/core/Application.h \
  /home/septchi/Projects/Torus/src/core/Window.h \
  /home/septchi/Projects/Torus/src/render/Mesh.h \
+ /home/septchi/Projects/Torus/src/render/MeshData.h \
  /home/septchi/Projects/Torus/src/render/Vertex.h \
  /usr/include/glm/glm.hpp /usr/include/glm/detail/_fixes.hpp \
  /usr/include/c++/16/cmath /usr/include/c++/16/bits/requires_hosted.h \
@@ -242,59 +243,28 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /usr/include/glm/detail/type_half.hpp \
  /usr/include/glm/detail/type_half.inl /usr/include/glm/integer.hpp \
  /usr/include/glm/detail/func_integer.inl \
- /home/septchi/Projects/Torus/src/render/Shader.h \
- /usr/include/c++/16/string /usr/include/c++/16/bits/stringfwd.h \
- /usr/include/c++/16/bits/char_traits.h \
+ /home/septchi/Projects/Torus/src/render/MeshLibrary.h \
+ /usr/include/c++/16/memory /usr/include/c++/16/bits/stl_tempbuf.h \
+ /usr/include/c++/16/bits/stl_raw_storage_iter.h \
+ /usr/include/c++/16/bits/align.h /usr/include/c++/16/bits/unique_ptr.h \
+ /usr/include/c++/16/bits/ostream.h /usr/include/c++/16/ios \
+ /usr/include/c++/16/iosfwd /usr/include/c++/16/bits/stringfwd.h \
  /usr/include/c++/16/bits/postypes.h /usr/include/c++/16/cwchar \
  /usr/include/wchar.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
  /usr/include/bits/types/wint_t.h /usr/include/bits/types/mbstate_t.h \
  /usr/include/bits/types/__mbstate_t.h /usr/include/bits/types/__FILE.h \
- /usr/include/bits/types/FILE.h /usr/include/c++/16/bits/localefwd.h \
- /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++locale.h \
- /usr/include/c++/16/clocale /usr/include/locale.h \
- /usr/include/bits/locale.h /usr/include/c++/16/iosfwd \
- /usr/include/c++/16/cctype /usr/include/ctype.h \
- /usr/include/c++/16/bits/ostream_insert.h \
- /usr/include/c++/16/bits/cxxabi_forced.h \
- /usr/include/c++/16/bits/basic_string.h /usr/include/c++/16/string_view \
- /usr/include/c++/16/bits/string_view.tcc \
- /usr/include/c++/16/ext/string_conversions.h /usr/include/c++/16/cstdlib \
- /usr/include/c++/16/cstdio /usr/include/stdio.h \
- /usr/include/bits/types/__fpos_t.h /usr/include/bits/types/__fpos64_t.h \
- /usr/include/bits/types/struct_FILE.h \
- /usr/include/bits/types/cookie_io_functions_t.h \
- /usr/include/bits/stdio_lim.h /usr/include/bits/stdio.h \
- /usr/include/c++/16/cerrno /usr/include/errno.h \
- /usr/include/bits/errno.h /usr/include/linux/errno.h \
- /usr/include/asm/errno.h /usr/include/asm-generic/errno.h \
- /usr/include/asm-generic/errno-base.h /usr/include/bits/types/error_t.h \
- /usr/include/c++/16/bits/charconv.h \
- /usr/include/c++/16/bits/basic_string.tcc /usr/include/SDL3/SDL_events.h \
- /usr/include/SDL3/SDL_stdinc.h /usr/include/SDL3/SDL_platform_defines.h \
- /usr/include/string.h /usr/include/strings.h \
- /usr/include/SDL3/SDL_begin_code.h /usr/include/SDL3/SDL_close_code.h \
- /usr/include/SDL3/SDL_audio.h /usr/include/SDL3/SDL_endian.h \
- /usr/include/SDL3/SDL_error.h /usr/include/SDL3/SDL_mutex.h \
- /usr/include/SDL3/SDL_atomic.h /usr/include/SDL3/SDL_thread.h \
- /usr/include/SDL3/SDL_properties.h /usr/include/SDL3/SDL_iostream.h \
- /usr/include/SDL3/SDL_camera.h /usr/include/SDL3/SDL_pixels.h \
- /usr/include/SDL3/SDL_surface.h /usr/include/SDL3/SDL_blendmode.h \
- /usr/include/SDL3/SDL_rect.h /usr/include/SDL3/SDL_gamepad.h \
- /usr/include/SDL3/SDL_guid.h /usr/include/SDL3/SDL_joystick.h \
- /usr/include/SDL3/SDL_power.h /usr/include/SDL3/SDL_sensor.h \
- /usr/include/SDL3/SDL_keyboard.h /usr/include/SDL3/SDL_keycode.h \
- /usr/include/SDL3/SDL_scancode.h /usr/include/SDL3/SDL_video.h \
- /usr/include/SDL3/SDL_mouse.h /usr/include/SDL3/SDL_pen.h \
- /usr/include/SDL3/SDL_touch.h /usr/include/c++/16/memory \
- /usr/include/c++/16/bits/stl_tempbuf.h \
- /usr/include/c++/16/bits/stl_raw_storage_iter.h \
- /usr/include/c++/16/bits/align.h /usr/include/c++/16/bits/unique_ptr.h \
- /usr/include/c++/16/bits/ostream.h /usr/include/c++/16/ios \
- /usr/include/c++/16/exception /usr/include/c++/16/bits/exception_ptr.h \
+ /usr/include/bits/types/FILE.h /usr/include/c++/16/exception \
+ /usr/include/c++/16/bits/exception_ptr.h \
  /usr/include/c++/16/bits/cxxabi_init_exception.h \
  /usr/include/c++/16/bits/nested_exception.h \
- /usr/include/c++/16/bits/ios_base.h /usr/include/c++/16/ext/atomicity.h \
+ /usr/include/c++/16/bits/char_traits.h \
+ /usr/include/c++/16/bits/localefwd.h \
+ /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++locale.h \
+ /usr/include/c++/16/clocale /usr/include/locale.h \
+ /usr/include/bits/locale.h /usr/include/c++/16/cctype \
+ /usr/include/ctype.h /usr/include/c++/16/bits/ios_base.h \
+ /usr/include/c++/16/ext/atomicity.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/gthr.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/gthr-default.h \
  /usr/include/pthread.h /usr/include/sched.h /usr/include/bits/sched.h \
@@ -311,7 +281,23 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /usr/include/bits/types/struct___jmp_buf_tag.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h \
  /usr/include/sys/single_threaded.h \
- /usr/include/c++/16/bits/locale_classes.h \
+ /usr/include/c++/16/bits/locale_classes.h /usr/include/c++/16/string \
+ /usr/include/c++/16/bits/ostream_insert.h \
+ /usr/include/c++/16/bits/cxxabi_forced.h \
+ /usr/include/c++/16/bits/basic_string.h /usr/include/c++/16/string_view \
+ /usr/include/c++/16/bits/string_view.tcc \
+ /usr/include/c++/16/ext/string_conversions.h /usr/include/c++/16/cstdlib \
+ /usr/include/c++/16/cstdio /usr/include/stdio.h \
+ /usr/include/bits/types/__fpos_t.h /usr/include/bits/types/__fpos64_t.h \
+ /usr/include/bits/types/struct_FILE.h \
+ /usr/include/bits/types/cookie_io_functions_t.h \
+ /usr/include/bits/stdio_lim.h /usr/include/bits/stdio.h \
+ /usr/include/c++/16/cerrno /usr/include/errno.h \
+ /usr/include/bits/errno.h /usr/include/linux/errno.h \
+ /usr/include/asm/errno.h /usr/include/asm-generic/errno.h \
+ /usr/include/asm-generic/errno-base.h /usr/include/bits/types/error_t.h \
+ /usr/include/c++/16/bits/charconv.h \
+ /usr/include/c++/16/bits/basic_string.tcc \
  /usr/include/c++/16/bits/locale_classes.tcc \
  /usr/include/c++/16/system_error \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/error_constants.h \
@@ -338,7 +324,38 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /usr/include/c++/16/bits/ranges_uninitialized.h \
  /usr/include/c++/16/bits/ranges_algobase.h \
  /usr/include/c++/16/pstl/glue_memory_defs.h \
- /usr/include/c++/16/pstl/execution_defs.h /usr/include/SDL3/SDL.h \
+ /usr/include/c++/16/pstl/execution_defs.h \
+ /home/septchi/Projects/Torus/src/render/Shader.h \
+ /home/septchi/Projects/Torus/src/scene/Scene.h \
+ /home/septchi/Projects/Torus/src/scene/RenderObject.h \
+ /usr/include/glm/gtc/matrix_transform.hpp \
+ /usr/include/glm/ext/matrix_projection.hpp \
+ /usr/include/glm/gtc/constants.hpp \
+ /usr/include/glm/ext/scalar_constants.hpp \
+ /usr/include/glm/ext/scalar_constants.inl \
+ /usr/include/glm/gtc/constants.inl \
+ /usr/include/glm/ext/matrix_projection.inl \
+ /usr/include/glm/ext/matrix_clip_space.hpp \
+ /usr/include/glm/ext/matrix_clip_space.inl \
+ /usr/include/glm/ext/matrix_transform.hpp \
+ /usr/include/glm/ext/matrix_transform.inl \
+ /usr/include/glm/gtc/matrix_transform.inl /usr/include/SDL3/SDL_events.h \
+ /usr/include/SDL3/SDL_stdinc.h /usr/include/SDL3/SDL_platform_defines.h \
+ /usr/include/string.h /usr/include/strings.h \
+ /usr/include/SDL3/SDL_begin_code.h /usr/include/SDL3/SDL_close_code.h \
+ /usr/include/SDL3/SDL_audio.h /usr/include/SDL3/SDL_endian.h \
+ /usr/include/SDL3/SDL_error.h /usr/include/SDL3/SDL_mutex.h \
+ /usr/include/SDL3/SDL_atomic.h /usr/include/SDL3/SDL_thread.h \
+ /usr/include/SDL3/SDL_properties.h /usr/include/SDL3/SDL_iostream.h \
+ /usr/include/SDL3/SDL_camera.h /usr/include/SDL3/SDL_pixels.h \
+ /usr/include/SDL3/SDL_surface.h /usr/include/SDL3/SDL_blendmode.h \
+ /usr/include/SDL3/SDL_rect.h /usr/include/SDL3/SDL_gamepad.h \
+ /usr/include/SDL3/SDL_guid.h /usr/include/SDL3/SDL_joystick.h \
+ /usr/include/SDL3/SDL_power.h /usr/include/SDL3/SDL_sensor.h \
+ /usr/include/SDL3/SDL_keyboard.h /usr/include/SDL3/SDL_keycode.h \
+ /usr/include/SDL3/SDL_scancode.h /usr/include/SDL3/SDL_video.h \
+ /usr/include/SDL3/SDL_mouse.h /usr/include/SDL3/SDL_pen.h \
+ /usr/include/SDL3/SDL_touch.h /usr/include/SDL3/SDL.h \
  /usr/include/SDL3/SDL_assert.h /usr/include/SDL3/SDL_asyncio.h \
  /usr/include/SDL3/SDL_bits.h /usr/include/SDL3/SDL_clipboard.h \
  /usr/include/SDL3/SDL_cpuinfo.h /usr/include/SDL3/SDL_dialog.h \
@@ -356,18 +373,6 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /usr/include/SDL3/SDL_oldnames.h \
  /home/septchi/Projects/Torus/external/glad/include/glad/glad.h \
  /home/septchi/Projects/Torus/external/glad/include/KHR/khrplatform.h \
- /usr/include/glm/gtc/matrix_transform.hpp \
- /usr/include/glm/ext/matrix_projection.hpp \
- /usr/include/glm/gtc/constants.hpp \
- /usr/include/glm/ext/scalar_constants.hpp \
- /usr/include/glm/ext/scalar_constants.inl \
- /usr/include/glm/gtc/constants.inl \
- /usr/include/glm/ext/matrix_projection.inl \
- /usr/include/glm/ext/matrix_clip_space.hpp \
- /usr/include/glm/ext/matrix_clip_space.inl \
- /usr/include/glm/ext/matrix_transform.hpp \
- /usr/include/glm/ext/matrix_transform.inl \
- /usr/include/glm/gtc/matrix_transform.inl \
  /usr/include/glm/gtc/type_ptr.hpp /usr/include/glm/gtc/quaternion.hpp \
  /usr/include/glm/ext/vector_relational.hpp \
  /usr/include/glm/ext/vector_relational.inl \
@@ -401,5 +406,6 @@ CMakeFiles/Torus.dir/src/core/Application.cpp.o: \
  /usr/include/glm/ext/vector_uint1.hpp \
  /usr/include/glm/ext/vector_uint1_sized.hpp /usr/include/c++/16/cstring \
  /usr/include/glm/gtc/type_ptr.inl \
+ /home/septchi/Projects/Torus/src/render/Primitives.h \
  /home/septchi/Projects/Torus/src/util/FileIO.h \
  /home/septchi/Projects/Torus/src/util/Log.h

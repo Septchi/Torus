@@ -31,9 +31,27 @@
 },
 {
   "directory": "/home/septchi/Projects/Torus/build",
+  "command": "/usr/sbin/c++  -I/home/septchi/Projects/Torus/src -I/home/septchi/Projects/Torus/external/glad/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.o -c /home/septchi/Projects/Torus/src/render/MeshLibrary.cpp",
+  "file": "/home/septchi/Projects/Torus/src/render/MeshLibrary.cpp",
+  "output": "CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.o"
+},
+{
+  "directory": "/home/septchi/Projects/Torus/build",
+  "command": "/usr/sbin/c++  -I/home/septchi/Projects/Torus/src -I/home/septchi/Projects/Torus/external/glad/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/Torus.dir/src/render/Primitives.cpp.o -c /home/septchi/Projects/Torus/src/render/Primitives.cpp",
+  "file": "/home/septchi/Projects/Torus/src/render/Primitives.cpp",
+  "output": "CMakeFiles/Torus.dir/src/render/Primitives.cpp.o"
+},
+{
+  "directory": "/home/septchi/Projects/Torus/build",
   "command": "/usr/sbin/c++  -I/home/septchi/Projects/Torus/src -I/home/septchi/Projects/Torus/external/glad/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/Torus.dir/src/render/Shader.cpp.o -c /home/septchi/Projects/Torus/src/render/Shader.cpp",
   "file": "/home/septchi/Projects/Torus/src/render/Shader.cpp",
   "output": "CMakeFiles/Torus.dir/src/render/Shader.cpp.o"
+},
+{
+  "directory": "/home/septchi/Projects/Torus/build",
+  "command": "/usr/sbin/c++  -I/home/septchi/Projects/Torus/src -I/home/septchi/Projects/Torus/external/glad/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/Torus.dir/src/scene/Scene.cpp.o -c /home/septchi/Projects/Torus/src/scene/Scene.cpp",
+  "file": "/home/septchi/Projects/Torus/src/scene/Scene.cpp",
+  "output": "CMakeFiles/Torus.dir/src/scene/Scene.cpp.o"
 },
 {
   "directory": "/home/septchi/Projects/Torus/build",

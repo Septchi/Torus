@@ -250,6 +250,54 @@ src/render/Mesh.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Mesh.cpp.s
 .PHONY : src/render/Mesh.cpp.s
 
+src/render/MeshLibrary.o: src/render/MeshLibrary.cpp.o
+.PHONY : src/render/MeshLibrary.o
+
+# target to build an object file
+src/render/MeshLibrary.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.o
+.PHONY : src/render/MeshLibrary.cpp.o
+
+src/render/MeshLibrary.i: src/render/MeshLibrary.cpp.i
+.PHONY : src/render/MeshLibrary.i
+
+# target to preprocess a source file
+src/render/MeshLibrary.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.i
+.PHONY : src/render/MeshLibrary.cpp.i
+
+src/render/MeshLibrary.s: src/render/MeshLibrary.cpp.s
+.PHONY : src/render/MeshLibrary.s
+
+# target to generate assembly for a file
+src/render/MeshLibrary.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.s
+.PHONY : src/render/MeshLibrary.cpp.s
+
+src/render/Primitives.o: src/render/Primitives.cpp.o
+.PHONY : src/render/Primitives.o
+
+# target to build an object file
+src/render/Primitives.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Primitives.cpp.o
+.PHONY : src/render/Primitives.cpp.o
+
+src/render/Primitives.i: src/render/Primitives.cpp.i
+.PHONY : src/render/Primitives.i
+
+# target to preprocess a source file
+src/render/Primitives.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Primitives.cpp.i
+.PHONY : src/render/Primitives.cpp.i
+
+src/render/Primitives.s: src/render/Primitives.cpp.s
+.PHONY : src/render/Primitives.s
+
+# target to generate assembly for a file
+src/render/Primitives.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Primitives.cpp.s
+.PHONY : src/render/Primitives.cpp.s
+
 src/render/Shader.o: src/render/Shader.cpp.o
 .PHONY : src/render/Shader.o
 
@@ -273,6 +321,30 @@ src/render/Shader.s: src/render/Shader.cpp.s
 src/render/Shader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/render/Shader.cpp.s
 .PHONY : src/render/Shader.cpp.s
+
+src/scene/Scene.o: src/scene/Scene.cpp.o
+.PHONY : src/scene/Scene.o
+
+# target to build an object file
+src/scene/Scene.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/scene/Scene.cpp.o
+.PHONY : src/scene/Scene.cpp.o
+
+src/scene/Scene.i: src/scene/Scene.cpp.i
+.PHONY : src/scene/Scene.i
+
+# target to preprocess a source file
+src/scene/Scene.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/scene/Scene.cpp.i
+.PHONY : src/scene/Scene.cpp.i
+
+src/scene/Scene.s: src/scene/Scene.cpp.s
+.PHONY : src/scene/Scene.s
+
+# target to generate assembly for a file
+src/scene/Scene.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Torus.dir/build.make CMakeFiles/Torus.dir/src/scene/Scene.cpp.s
+.PHONY : src/scene/Scene.cpp.s
 
 src/util/FileIO.o: src/util/FileIO.cpp.o
 .PHONY : src/util/FileIO.o
@@ -346,9 +418,18 @@ help:
 	@echo "... src/render/Mesh.o"
 	@echo "... src/render/Mesh.i"
 	@echo "... src/render/Mesh.s"
+	@echo "... src/render/MeshLibrary.o"
+	@echo "... src/render/MeshLibrary.i"
+	@echo "... src/render/MeshLibrary.s"
+	@echo "... src/render/Primitives.o"
+	@echo "... src/render/Primitives.i"
+	@echo "... src/render/Primitives.s"
 	@echo "... src/render/Shader.o"
 	@echo "... src/render/Shader.i"
 	@echo "... src/render/Shader.s"
+	@echo "... src/scene/Scene.o"
+	@echo "... src/scene/Scene.i"
+	@echo "... src/scene/Scene.s"
 	@echo "... src/util/FileIO.o"
 	@echo "... src/util/FileIO.i"
 	@echo "... src/util/FileIO.s"

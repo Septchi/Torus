@@ -2,6 +2,7 @@ CMakeFiles/Torus.dir/src/render/Mesh.cpp.o: \
  /home/septchi/Projects/Torus/src/render/Mesh.cpp \
  /usr/include/stdc-predef.h \
  /home/septchi/Projects/Torus/src/render/Mesh.h \
+ /home/septchi/Projects/Torus/src/render/MeshData.h \
  /home/septchi/Projects/Torus/src/render/Vertex.h \
  /usr/include/glm/glm.hpp /usr/include/glm/detail/_fixes.hpp \
  /usr/include/c++/16/cmath /usr/include/c++/16/bits/requires_hosted.h \

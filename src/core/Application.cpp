@@ -5,7 +5,7 @@
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/type_ptr.hpp>
 
-#include "render/Vertex.h"
+#include "render/Primitives.h"
 #include "util/FileIO.h"
 #include "util/Log.h"
 
@@ -21,10 +21,10 @@ bool Application::Init() {
         return false;
     }
 
-    if (!InitGeometry())
-        return false;
     if (!InitShaders())
         return false;
+
+    InitScene();
 
     glEnable(GL_DEPTH_TEST);
     glViewport(0, 0, m_windowWidth, m_windowHeight);
@@ -34,51 +34,47 @@ bool Application::Init() {
     return true;
 }
 
-bool Application::InitGeometry() {
-    using Render::Vertex;
+bool Application::InitShaders() {
+    const std::string base = FileIO::ExecutableDir();
+    if (!m_shader.LoadFromFiles(base + "assets/shaders/default.vert",
+                                base + "assets/shaders/default.frag")) {
+        Log::Error("Shader load failed");
+        return false;
+    }
 
-    std::vector<Vertex> vertices = {
-        // front face (+Z)
-        {{-0.5f, -0.5f, 0.5f}, {1.0f, 0.0f, 0.0f}},
-        {{0.5f, -0.5f, 0.5f}, {0.0f, 1.0f, 0.0f}},
-        {{0.5f, 0.5f, 0.5f}, {0.0f, 0.0f, 1.0f}},
-        {{-0.5f, 0.5f, 0.5f}, {1.0f, 1.0f, 0.0f}},
-        // back face (-Z)
-        {{-0.5f, -0.5f, -0.5f}, {1.0f, 0.5f, 0.0f}},
-        {{0.5f, -0.5f, -0.5f}, {0.5f, 1.0f, 0.0f}},
-        {{0.5f, 0.5f, -0.5f}, {0.0f, 0.5f, 1.0f}},
-        {{-0.5f, 0.5f, -0.5f}, {1.0f, 0.0f, 1.0f}},
-    };
-
-    std::vector<unsigned int> indices = {
-        0, 1, 2, 2, 3, 0, // front
-        4, 5, 6, 6, 7, 4, // back
-        0, 1, 5, 5, 4, 0, // bottom
-        2, 3, 7, 7, 6, 2, // top
-        1, 2, 6, 6, 5, 1, // right
-        0, 3, 7, 7, 4, 0, // left
-    };
-
-    m_cube = std::make_unique<Render::Mesh>(vertices, indices);
+    m_modelLoc = m_shader.UniformLocation("uModel");
+    m_viewProjLoc = m_shader.UniformLocation("uViewProj");
+    if (m_modelLoc < 0 || m_viewProjLoc < 0) {
+        Log::Error("Shader is missing uModel or uViewProj uniform");
+        return false;
+    }
     return true;
 }
 
-bool Application::InitShaders() {
-    std::string base = FileIO::ExecutableDir();
-    const std::string vertPath = base + "assets/shaders/default.vert";
-    const std::string fragPath = base + "assets/shaders/default.frag";
+void Application::InitScene() {
+    using namespace Render;
 
-    if (!m_shader.LoadFromFiles(vertPath, fragPath)) {
-        Log::Error("Shader loading failed");
-        return false;
-    }
+    // ---- 1. Register every mesh ONCE ----
+    m_meshes.Load("cube", Primitives::Cube(0.5f));
+    m_meshes.Load("plane", Primitives::Plane(3.0f));
 
-    m_mvpLocation = m_shader.UniformLocation("uMVP");
-    if (m_mvpLocation < 0) {
-        Log::Error("Uniform 'uMVP' not found in shader program");
-        return false;
-    }
-    return true;
+    // ---- 2. Place instances in the scene (no GPU calls) ----
+    RenderObject cube;
+    cube.meshKey = "cube";
+    cube.position = {0.0f, 0.5f, 0.0f};
+    cube.rotationSpeed = 1.0f;
+    m_scene.Add(cube);
+
+    RenderObject cube2 = cube; // reuse the template!
+    cube2.position = {1.5f, 0.5f, 0.0f};
+    cube2.scale = {0.5f, 0.5f, 0.5f};
+    cube2.rotationSpeed = -2.0f;
+    m_scene.Add(cube2);
+
+    RenderObject ground;
+    ground.meshKey = "plane";
+    ground.position = {0.0f, 0.0f, 0.0f};
+    m_scene.Add(ground);
 }
 
 void Application::HandleEvent(const SDL_Event &e) {
@@ -104,23 +100,30 @@ void Application::Render() {
 
     const float t = static_cast<float>(SDL_GetTicks()) / 1000.0f;
 
-    glm::mat4 model =
-        glm::rotate(glm::mat4(1.0f), t, glm::vec3(0.5f, 1.0f, 0.0f));
-    glm::mat4 view =
-        glm::translate(glm::mat4(1.0f), glm::vec3(0.0f, 0.0f, -3.0f));
-
     const float aspect = (m_windowHeight > 0)
                              ? static_cast<float>(m_windowWidth) /
                                    static_cast<float>(m_windowHeight)
                              : 1.0f;
 
+    glm::mat4 view =
+        glm::translate(glm::mat4(1.0f), glm::vec3(0.0f, 0.0f, -3.0f));
     glm::mat4 proj =
         glm::perspective(glm::radians(45.0f), aspect, 0.1f, 100.0f);
-    glm::mat4 mvp = proj * view * model;
+    glm::mat4 viewProj = proj * view;
 
     m_shader.Bind();
-    glUniformMatrix4fv(m_mvpLocation, 1, GL_FALSE, glm::value_ptr(mvp));
-    m_cube->Draw();
+    glUniformMatrix4fv(m_viewProjLoc, 1, GL_FALSE, glm::value_ptr(viewProj));
+
+    for (const auto &obj : m_scene.Objects()) {
+        Render::Mesh *mesh = m_meshes.Get(obj.meshKey);
+        if (!mesh) {
+            Log::Warn("RenderObject references unknown mesh: " + obj.meshKey);
+            continue;
+        }
+        const glm::mat4 model = obj.Model();
+        glUniformMatrix4fv(m_modelLoc, 1, GL_FALSE, glm::value_ptr(model));
+        mesh->Draw();
+    }
 
     SDL_GL_SwapWindow(m_window->Handle());
 }

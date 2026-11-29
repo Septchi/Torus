@@ -7,7 +7,10 @@ Torus: \
   CMakeFiles/Torus.dir/src/core/Window.cpp.o \
   CMakeFiles/Torus.dir/src/main.cpp.o \
   CMakeFiles/Torus.dir/src/render/Mesh.cpp.o \
+  CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.o \
+  CMakeFiles/Torus.dir/src/render/Primitives.cpp.o \
   CMakeFiles/Torus.dir/src/render/Shader.cpp.o \
+  CMakeFiles/Torus.dir/src/scene/Scene.cpp.o \
   CMakeFiles/Torus.dir/src/util/FileIO.cpp.o \
   CMakeFiles/Torus.dir/src/util/Log.cpp.o \
   /usr/lib/libSDL3.so.0.4.18 \
@@ -67,7 +70,13 @@ CMakeFiles/Torus.dir/src/main.cpp.o:
 
 CMakeFiles/Torus.dir/src/render/Mesh.cpp.o:
 
+CMakeFiles/Torus.dir/src/render/MeshLibrary.cpp.o:
+
+CMakeFiles/Torus.dir/src/render/Primitives.cpp.o:
+
 CMakeFiles/Torus.dir/src/render/Shader.cpp.o:
+
+CMakeFiles/Torus.dir/src/scene/Scene.cpp.o:
 
 CMakeFiles/Torus.dir/src/util/FileIO.cpp.o:
 

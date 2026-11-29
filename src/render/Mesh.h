@@ -1,4 +1,5 @@
 #pragma once
+#include "render/MeshData.h"
 #include "render/Vertex.h"
 #include <vector>
 
@@ -8,6 +9,7 @@ class Mesh {
   public:
     Mesh(const std::vector<Vertex> &vertices,
          const std::vector<unsigned int> &indices);
+    explicit Mesh(const MeshData &data);
     ~Mesh();
 
     Mesh(const Mesh &) = delete;

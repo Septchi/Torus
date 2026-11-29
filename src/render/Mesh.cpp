@@ -32,6 +32,8 @@ Mesh::Mesh(const std::vector<Vertex> &vertices,
     glBindVertexArray(0);
 }
 
+Mesh::Mesh(const MeshData &data) : Mesh(data.vertices, data.indices) {}
+
 Mesh::~Mesh() {
     glDeleteBuffers(1, &m_ebo);
     glDeleteBuffers(1, &m_vbo);
