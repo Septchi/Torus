@@ -56,12 +56,13 @@ void Application::InitScene() {
 
     // ---- 1. Register every mesh ONCE ----
     m_meshes.Load("cube", Primitives::Cube(0.5f));
-    m_meshes.Load("plane", Primitives::Plane(3.0f));
+    // m_meshes.Load("plane", Primitives::Plane(3.0f));
 
     // ---- 2. Place instances in the scene (no GPU calls) ----
     RenderObject cube;
     cube.meshKey = "cube";
-    cube.position = {0.0f, 0.5f, 0.0f};
+    cube.position = {0.0f, 0.0f, 0.0f};
+    cube.rotationAngle = 0.5f;
     cube.rotationSpeed = 1.0f;
     m_scene.Add(cube);
 
@@ -69,12 +70,12 @@ void Application::InitScene() {
     cube2.position = {1.5f, 0.5f, 0.0f};
     cube2.scale = {0.5f, 0.5f, 0.5f};
     cube2.rotationSpeed = -2.0f;
-    m_scene.Add(cube2);
+    // m_scene.Add(cube2);
 
-    RenderObject ground;
-    ground.meshKey = "plane";
-    ground.position = {0.0f, 0.0f, 0.0f};
-    m_scene.Add(ground);
+    // RenderObject ground;
+    // ground.meshKey = "plane";
+    // ground.position = {0.0f, 0.0f, 0.0f};
+    // m_scene.Add(ground);
 }
 
 void Application::HandleEvent(const SDL_Event &e) {

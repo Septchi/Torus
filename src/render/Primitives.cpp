@@ -4,17 +4,18 @@ namespace Render::Primitives {
 
 MeshData Cube(float s) {
     MeshData d;
+    glm::vec3 m_green = {0.0f, 1.0f, 0.0};
     d.vertices = {
         // front (+Z)
-        {{-s, -s, s}, {1.0f, 0.0f, 0.0f}},
-        {{s, -s, s}, {0.0f, 1.0f, 0.0f}},
-        {{s, s, s}, {0.0f, 0.0f, 1.0f}},
-        {{-s, s, s}, {1.0f, 1.0f, 0.0f}},
+        {{-s, -s, s}, m_green},
+        {{s, -s, s}, m_green},
+        {{s, s, s}, m_green},
+        {{-s, s, s}, m_green},
         // back (-Z)
-        {{-s, -s, -s}, {1.0f, 0.5f, 0.0f}},
-        {{s, -s, -s}, {0.5f, 1.0f, 0.0f}},
-        {{s, s, -s}, {0.0f, 0.5f, 1.0f}},
-        {{-s, s, -s}, {1.0f, 0.0f, 1.0f}},
+        {{-s, -s, -s}, m_green},
+        {{s, -s, -s}, m_green},
+        {{s, s, -s}, m_green},
+        {{-s, s, -s}, m_green},
     };
     d.indices = {
         0, 1, 2, 2, 3, 0, // front
